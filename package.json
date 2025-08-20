@@ -1,0 +1,9 @@
+{
+  "dependencies": {
+    "@tailwindcss/cli": "^4.1.12",
+    "tailwindcss": "^4.1.12"
+  },
+  "scripts": {
+    "tw" : "npx @tailwindcss/cli -i ./assets/css/style.css -o ./assets/css/output.css --watch"
+  }
+}
